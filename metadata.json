@@ -1,0 +1,6 @@
+{
+  "name": "Robot Design & Selection Optimizer",
+  "description": "An interactive tool for stress analysis, link dimension optimization, and motor-gearbox selection for single-link robots. Includes beginner-friendly C++ code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
